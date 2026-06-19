@@ -1,0 +1,18 @@
+# Скопируй этот файл в application.properties и заполни значения
+# cp application.properties.example application.properties
+
+spring.application.name=ivr-backend
+
+# --- PostgreSQL (Supabase) ------------------
+spring.datasource.url=jdbc:postgresql://YOUR_HOST:5432/postgres
+spring.datasource.username=postgres
+spring.datasource.password=YOUR_PASSWORD
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+
+# --- JWT ------------------------------------
+# Минимум 32 символа, придумай сам
+jwt.secret=REPLACE_WITH_RANDOM_STRING_MIN_32_CHARS
+
+# --- ML Service (Python FastAPI) ------------
+ml.service.url=http://localhost:8000
